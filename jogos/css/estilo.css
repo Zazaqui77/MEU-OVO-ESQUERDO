@@ -1,0 +1,33 @@
+body{
+    background: url('/img/dark-and-blue-galaxy-1iohmb3sspy84qhg.jpg');
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+img{
+    height: 280px;
+    width: 488px;
+    border-radius: 20px;
+}
+
+.central{
+    background:rgba(245, 245, 245, 0) ;
+    width: fit-content;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.central button{
+    background: black;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+
